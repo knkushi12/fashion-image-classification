@@ -13,14 +13,6 @@ to recognise different types of clothing.
 ## Dataset
 Fashion-MNIST dataset.
 
-## Technologies
-- Python
-- TensorFlow
-- Keras
-- NumPy
-- Matplotlib
-- Streamlit
-
 ## Methodology
 1. Dataset collection
 2. Image preprocessing
